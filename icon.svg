@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#000000"/>
+  <defs>
+    <radialGradient id="lexusGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveLine" x1="64" y1="256" x2="448" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.25"/>
+      <stop offset="28%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="72%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="waveSoft" x1="80" y1="256" x2="432" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="210" fill="url(#lexusGlow)"/>
+  <circle cx="256" cy="256" r="158" stroke="#3B82F6" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M84 256 C128 256, 148 168, 192 168 C236 168, 226 344, 256 344 C286 344, 276 168, 320 168 C364 168, 384 256, 428 256" stroke="url(#waveSoft)" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+  <path d="M84 256 C128 256, 148 168, 192 168 C236 168, 226 344, 256 344 C286 344, 276 168, 320 168 C364 168, 384 256, 428 256" stroke="url(#waveLine)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M98 256 C140 256, 166 204, 206 204 C244 204, 240 308, 256 308 C272 308, 268 204, 306 204 C346 204, 372 256, 414 256" stroke="#7DD3FC" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
